@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**Sahana-Ambegoda/Sahana-Ambegoda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Sahana Ambegoda! 👋
 
-Here are some ideas to get you started:
+### 🎓 AI Undergraduate | Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm currently pursuing a Bachelor's degree in Artificial Intelligence and building my skills in programming and software development.
+
+### 🚀 About Me
+
+- 🎓 Undergraduate in Artificial Intelligence
+- 💻 Interested in Software Engineering and AI
+- 🌱 Currently learning Java, Python and Object-Oriented Programming
+- 🧠 Interested in problem-solving and developing software applications
+- 🇱🇰 Based in Sri Lanka
+
+### 🛠️ Technologies & Skills
+
+- Java
+- Python
+- Object-Oriented Programming
+- Git & GitHub
+- Artificial Intelligence (Learning)
+
+### 📌 My Goals
+
+- Build real-world software projects
+- Improve my programming skills
+- Explore Artificial Intelligence and Machine Learning
+- Become a professional Software Engineer
+
+### 🤝 Connect With Me
+
+- GitHub: [@Sahana-Ambegoda](https://github.com/Sahana-Ambegoda)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+
+
